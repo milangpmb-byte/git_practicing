@@ -18,3 +18,6 @@ def multiply_nums(a,b):
     "Returns the multiplication of a and b"
     return a * b
 
+def bzzz(b):
+    for i in range(1):
+        return i 
